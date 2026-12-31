@@ -134,8 +134,8 @@
 - dance: Cha Cha
   videos:
   - title: Cha Cha · Latin · Level 3
+    url: https://youtu.be/DN_9Fq2-Sc0?t=10
     tags: [new, latin]
-    filename: Cha cha level 3.MOV
   - title: Cha Cha · Latin · Level 2
     url: https://youtu.be/bLVOCpYhQtk?t=10
     tags: [latin]
@@ -154,12 +154,12 @@
   - title: Cha Cha · Footwork
     tags: [latin, rhythm, skill]
     filename: Chacha rythm footwork skill.mov
-    
+
 - dance: Samba
   videos:
   - title: Samba · Latin · Level 3
+    url: https://youtu.be/OD4_HKccs_M?t=10
     tags: [latin]
-    filename: Samba level 3.MOV
   - title: Samba · Latin · Level 2
     url: https://youtu.be/JctNCNaBnOY?t=10
     tags: [latin]
@@ -187,9 +187,9 @@
 
 - dance: Paso Doble
   videos:
-  - title: Paso Doble · Latin · Level 3 · A
+  - title: Paso Doble · Latin · Level 3
+    url: https://youtu.be/DmJPbdcFgpY?t=10
     tags: [new, latin]
-    filename: Paso doble level 3 first part.MOV
   - title: Paso Doble · Latin · Level 2
     tags: [latin]
     filename: Paso Doble level 2.mov
@@ -256,6 +256,9 @@
 
 - dance: Skills
   videos:
+  - title: Skills · Rhythm · Footwork
+    tags: [new, rhythm, skill]
+    filename: Rythm footwork skill.MOV
   - title: Skills · Latin Arms
     tags: [latin, skill]
     filename: Latin arms.MOV

@@ -371,14 +371,13 @@
       {
         "id": 31,
         "title": "Cha Cha · Latin · Level 3",
-        "url": "https://drive.google.com/file/d/1ryFHg7Tm7cLqRafORJcJJ0hTN5I3er14/view",
+        "url": "https://youtu.be/DN_9Fq2-Sc0?t=10",
         "type": "video",
         "tags": [
           "new",
           "latin"
         ],
-        "description": "",
-        "thumbnail": "thumbnails/cha-cha-level-3.jpg"
+        "description": ""
       },
       {
         "id": 32,
@@ -456,13 +455,12 @@
       {
         "id": 38,
         "title": "Samba · Latin · Level 3",
-        "url": "https://drive.google.com/file/d/11xV_SUjUN4CeM_hPkL-IxSA3f9Hb1zuk/view",
+        "url": "https://youtu.be/OD4_HKccs_M?t=10",
         "type": "video",
         "tags": [
           "latin"
         ],
-        "description": "",
-        "thumbnail": "thumbnails/samba-level-3.jpg"
+        "description": ""
       },
       {
         "id": 39,
@@ -553,15 +551,14 @@
     "videos": [
       {
         "id": 46,
-        "title": "Paso Doble · Latin · Level 3 · A",
-        "url": "https://drive.google.com/file/d/1gzrOSOsHbg5AXv3vHUU9rhGa_UPSWKBO/view",
+        "title": "Paso Doble · Latin · Level 3",
+        "url": "https://youtu.be/DmJPbdcFgpY?t=10",
         "type": "video",
         "tags": [
           "new",
           "latin"
         ],
-        "description": "",
-        "thumbnail": "thumbnails/paso-doble-level-3-first-part.jpg"
+        "description": ""
       },
       {
         "id": 47,
@@ -788,6 +785,19 @@
     "videos": [
       {
         "id": 65,
+        "title": "Skills · Rhythm · Footwork",
+        "url": "https://drive.google.com/file/d/1UO-doNU3XmumryQuK1--f2JXQeHLSAmf/view",
+        "type": "video",
+        "tags": [
+          "new",
+          "rhythm",
+          "skill"
+        ],
+        "description": "",
+        "thumbnail": "thumbnails/rythm-footwork-skill.jpg"
+      },
+      {
+        "id": 66,
         "title": "Skills · Latin Arms",
         "url": "https://drive.google.com/file/d/18Z0nZqIHyEcb5V-qi804on5EweTS3yNz/view",
         "type": "video",
@@ -799,7 +809,7 @@
         "thumbnail": "thumbnails/latin-arms.jpg"
       },
       {
-        "id": 66,
+        "id": 67,
         "title": "Skills · Positions",
         "url": "https://drive.google.com/file/d/1s01jaI4pvzTR4P6_GfRiqkha1JiaJMcp/view",
         "type": "video",
@@ -812,7 +822,7 @@
         "thumbnail": "thumbnails/latin-exercise.jpg"
       },
       {
-        "id": 67,
+        "id": 68,
         "title": "Skills · International · Warm-up",
         "url": "https://drive.google.com/file/d/1EHwm3cyfT1JjLCaBD17VreYR3XF4hGZe/view",
         "type": "video",
@@ -824,7 +834,7 @@
         "thumbnail": "thumbnails/international-warm-up.jpg"
       },
       {
-        "id": 68,
+        "id": 69,
         "title": "Cane Dance · Guys Group · First half",
         "url": "https://photos.app.goo.gl/RxC1CdUu41BtMXTS9",
         "type": "video",
@@ -835,7 +845,7 @@
         "description": ""
       },
       {
-        "id": 69,
+        "id": 70,
         "title": "Cane Dance · Guys Group · Latest Version",
         "url": "https://photos.app.goo.gl/S7xj6YrVTbbfaTWo9",
         "type": "video",
@@ -851,7 +861,7 @@
     "dance": "Mambo",
     "videos": [
       {
-        "id": 70,
+        "id": 71,
         "title": "Mambo · Follower",
         "url": "https://drive.google.com/file/d/1QVdu3QH6MaYjFt_lyNRLLYM7C3edOR8d/view",
         "type": "video",
