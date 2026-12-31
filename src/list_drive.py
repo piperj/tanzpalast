@@ -91,6 +91,10 @@ def wait_for_sync(names: set[str], timeout: int = DEFAULT_SYNC_TIMEOUT,
     isn't visible until the upload finishes). Returns False on timeout — the
     caller still ends up with whatever's freshest; a subsequent build will
     just name exactly what's still missing.
+
+    Also keeps waiting while any `*.compact.*` temp file is still listed:
+    a name showing up isn't proof Drive has settled if a leftover temp
+    upload is still there to be deleted.
     """
     root_id = get_root_id()
     if not root_id:
@@ -101,14 +105,14 @@ def wait_for_sync(names: set[str], timeout: int = DEFAULT_SYNC_TIMEOUT,
     waited = 0
     while True:
         index = write_index(list_videos(service, root_id))
-        missing = names - index.keys()
-        if not missing:
+        pending = (names - index.keys()) | {n for n in index if ".compact." in n}
+        if not pending:
             return True
         if time.monotonic() >= deadline:
-            print(f"  ! Drive still hasn't synced {len(missing)} file(s) after {timeout}s: "
-                  f"{', '.join(sorted(missing))}", file=sys.stderr)
+            print(f"  ! Drive still hasn't synced {len(pending)} file(s) after {timeout}s: "
+                  f"{', '.join(sorted(pending))}", file=sys.stderr)
             return False
-        print(f"  waiting for Drive to finish syncing {len(missing)} file(s)... ({waited}s)")
+        print(f"  waiting for Drive to finish syncing {len(pending)} file(s)... ({waited}s)")
         time.sleep(poll_interval)
         waited += poll_interval
 

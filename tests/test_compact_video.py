@@ -79,6 +79,16 @@ class TestTargetDims:
 
 
 class TestCompact:
+    @pytest.fixture(autouse=True)
+    def _scratch_tmp_dir(self, tmp_path):
+        """Redirect TMP_DIR into tmp_path so tests never touch the real system temp."""
+        original = compact_video.TMP_DIR
+        compact_video.TMP_DIR = tmp_path / "scratch"
+        try:
+            yield
+        finally:
+            compact_video.TMP_DIR = original
+
     def _fake_ffmpeg_then_probe(self, out_duration, out_bytes=b"compacted bytes"):
         """subprocess.run side_effect: first call is ffmpeg (writes tmp), second is the
         post-encode ffprobe validation call."""
@@ -172,10 +182,34 @@ class TestCompact:
         assert src.read_bytes() == b"original bytes"
         assert not (tmp_path / "clip.compact.mov").exists()
 
+    def test_encodes_outside_source_dir(self, tmp_path):
+        # Regression: a sibling temp in data/ got uploaded by Drive sync, so
+        # scans caught stray `.compact.MOV` entries mid-rename.
+        src = tmp_path / "data" / "clip.mov"
+        src.parent.mkdir()
+        src.write_bytes(b"original bytes")
+        info = {"width": 3840, "height": 2160, "duration": 10.0}
+        fake = self._fake_ffmpeg_then_probe(10.0)
+        outputs = []
+
+        def run(cmd, **kwargs):
+            if cmd[0] == "ffmpeg":
+                outputs.append(Path(cmd[-1]))
+            return fake(cmd, **kwargs)
+
+        with patch("compact_video.subprocess.run", side_effect=run):
+            ok = compact_video._compact(src, info, max_edge=1920, crf=21, preset="medium")
+
+        assert ok is True
+        assert outputs[0].parent == compact_video.TMP_DIR
+        assert sorted(p.name for p in src.parent.iterdir()) == ["clip.mov"]
+        assert src.read_bytes() == b"compacted bytes"
+
     def test_clears_stale_leftover_before_encoding(self, tmp_path):
         src = tmp_path / "clip.mov"
         src.write_bytes(b"original bytes")
-        stale = tmp_path / "clip.compact.mov"
+        compact_video.TMP_DIR.mkdir()
+        stale = compact_video.TMP_DIR / "clip.compact.mov"
         stale.write_bytes(b"leftover from a crashed run")
         info = {"width": 3840, "height": 2160, "duration": 10.0}
 

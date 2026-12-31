@@ -120,6 +120,23 @@ class TestWaitForSync:
         assert ok is True
         mock_sleep.assert_called_once_with(5)
 
+    def test_waits_for_compact_temp_file_to_disappear(self, monkeypatch):
+        # The final name can show up while a `.compact` temp upload is still
+        # listed; that's not settled yet.
+        monkeypatch.setenv("TANZPALAST_DRIVE_ROOT", "root-id")
+        responses = [
+            [{"name": "a.MOV", "id": "1", "drive_path": "a.MOV"},
+             {"name": "a.compact.MOV", "id": "2", "drive_path": "a.compact.MOV"}],
+            [{"name": "a.MOV", "id": "1", "drive_path": "a.MOV"}],
+        ]
+        with patch("list_drive.get_drive_service"), \
+             patch("list_drive.list_videos", side_effect=responses), \
+             patch("list_drive.write_index", side_effect=lambda items: {i["name"]: i for i in items}), \
+             patch("list_drive.time.sleep") as mock_sleep:
+            ok = list_drive.wait_for_sync({"a.MOV"}, timeout=60, poll_interval=5)
+        assert ok is True
+        mock_sleep.assert_called_once_with(5)
+
     def test_returns_false_on_timeout(self, monkeypatch):
         monkeypatch.setenv("TANZPALAST_DRIVE_ROOT", "root-id")
         with patch("list_drive.get_drive_service"), \

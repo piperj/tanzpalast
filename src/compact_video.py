@@ -12,12 +12,21 @@ are skipped automatically.
 Output stays in the same container (.mov/.MOV) so tanzpalast.yaml's
 `filename:` references need no changes — the file is swapped in place.
 
-Atomicity: ffmpeg writes to a sibling `*.compact.mov` temp file; the source
-is never opened for writing. The temp output is validated (readable, size>0,
-duration within 10% of the source) before an atomic rename swaps it over the
+Atomicity: ffmpeg writes to a `*.compact.mov` temp file in TMP_DIR; the
+source is never opened for writing. The temp output is validated (readable,
+size>0, duration within 10% of the source) before a rename swaps it over the
 original. A hang is bounded by --timeout (kills ffmpeg, original untouched).
-Worst case on any failure is a stray `.compact` leftover next to the source,
-which the next run's scan ignores and ffmpeg's `-y` overwrites on retry.
+Worst case on any failure is a stray `.compact` leftover in TMP_DIR, which
+ffmpeg's `-y` overwrites on retry.
+
+Why TMP_DIR and not a sibling in data/: data/ lives inside the Drive-synced
+folder, so a sibling temp file gets uploaded to Drive mid-encode, then renamed,
+then deleted — and a scan can catch any intermediate state (a stray
+`.compact.MOV` entry, or only the temp name and not the final one). Encoding
+outside the synced tree means Drive only ever sees the finished file replace
+the original. The system temp dir sits on the same APFS volume as the Drive
+mount, so the final os.replace stays an atomic rename; if it ever doesn't
+(EXDEV), we fall back to a copy.
 
 Drive sync: swapping a file's bytes in place (same filename) still gets it a
 new Drive file ID, because the cloud-storage provider treats it as a
@@ -35,16 +44,20 @@ Usage:
 """
 
 import argparse
+import errno
 import json
+import os
 import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 import list_drive
 
 ROOT = Path(__file__).parent.parent
 DATA_DIR = ROOT / "data"
+TMP_DIR = Path(tempfile.gettempdir()) / "tanzpalast-compact"  # outside the Drive-synced tree
 
 DEFAULT_MAX_EDGE = 1920
 DEFAULT_BITRATE_THRESHOLD = 8_000_000  # bits/sec
@@ -100,11 +113,12 @@ def _compact(src: Path, info: dict, max_edge: int, crf: int, preset: str,
     """Encode to a sibling temp file and only swap it over `src` once it
     verifiably succeeded (see module docstring: atomicity). `src` is never
     opened for writing, so a hung, killed, or garbage-producing ffmpeg run
-    can't corrupt it — worst case is a `.compact` leftover next to it, which
-    the next `collect_sources()` scan ignores.
+    can't corrupt it — worst case is a `.compact` leftover in TMP_DIR. The
+    temp file lives outside data/ so Drive never syncs it (see module docstring).
     """
     width, height = _target_dims(info, max_edge)
-    tmp = src.parent / f"{src.stem}.compact{src.suffix}"
+    TMP_DIR.mkdir(parents=True, exist_ok=True)
+    tmp = TMP_DIR / f"{src.stem}.compact{src.suffix}"
     tmp.unlink(missing_ok=True)  # clear any stale leftover from a prior crash
 
     def fail(msg: str) -> bool:
@@ -139,7 +153,12 @@ def _compact(src: Path, info: dict, max_edge: int, crf: int, preset: str,
         return fail(f"output failed validation (duration {out_info['duration']:.1f}s vs "
                     f"source {info['duration']:.1f}s)")
 
-    tmp.replace(src)  # atomic rename on the same filesystem — no partial-write window
+    try:
+        os.replace(tmp, src)  # atomic rename on the same volume — no partial-write window
+    except OSError as e:
+        if e.errno != errno.EXDEV:
+            raise
+        shutil.move(tmp, src)  # cross-volume TMP_DIR: copy fallback
     return True
 
 
