@@ -290,6 +290,19 @@
         ],
         "description": "",
         "thumbnail": "thumbnails/foxtrot-smooth-ladies-footwork-skill.jpg"
+      },
+      {
+        "id": 25,
+        "title": "Cane Dance · Guys Group · Dec 2026",
+        "url": "https://drive.google.com/file/d/1dydYU9eWqYvD5OtoE4OJQzeUOthnkyNH/view",
+        "type": "video",
+        "tags": [
+          "new",
+          "showcase",
+          "group"
+        ],
+        "description": "",
+        "thumbnail": "thumbnails/cane-dance-guys-group-dec-2026.jpg"
       }
     ]
   },
@@ -297,7 +310,7 @@
     "dance": "Quickstep",
     "videos": [
       {
-        "id": 25,
+        "id": 26,
         "title": "Quickstep · International · Level 3 · A",
         "url": "https://drive.google.com/file/d/1-BTT1vIhakYDUrOYl6XCWU5csSTw0ksA/view",
         "type": "video",
@@ -309,7 +322,7 @@
         "thumbnail": "thumbnails/quickstep-level-3-part-a.jpg"
       },
       {
-        "id": 26,
+        "id": 27,
         "title": "Quickstep · International · Level 2 · Helen",
         "url": "https://drive.google.com/file/d/19bXd6KCLiDDIJnCRJLsujAhwjFRSf8Ee/view",
         "type": "video",
@@ -320,7 +333,7 @@
         "thumbnail": "thumbnails/quickstep-level-2.jpg"
       },
       {
-        "id": 27,
+        "id": 28,
         "title": "Quickstep · International · Level 2 · Kris",
         "url": "https://youtu.be/A1n0oY7K3iQ?t=10",
         "type": "video",
@@ -330,7 +343,7 @@
         "description": ""
       },
       {
-        "id": 28,
+        "id": 29,
         "title": "Quickstep · Slip Pivot",
         "url": "https://drive.google.com/file/d/1S2Z10iY3IGKa9QdDTqfUoJqTZAKPjPHN/view",
         "type": "video",
@@ -342,7 +355,7 @@
         "thumbnail": "thumbnails/quickstep-slip-pivot.jpg"
       },
       {
-        "id": 29,
+        "id": 30,
         "title": "Quickstep · Smooth",
         "url": "https://drive.google.com/file/d/1SorMzoy62kYH83a6SWIkP62Z4pbELf9e/view",
         "type": "video",
@@ -353,7 +366,7 @@
         "thumbnail": "thumbnails/quickstep-smooth.jpg"
       },
       {
-        "id": 30,
+        "id": 31,
         "title": "Quickstep · Chrystal",
         "url": "https://share.icloud.com/photos/0f4sxPk6Bq81eo7Bmm4kjpSAA",
         "type": "video",
@@ -369,7 +382,7 @@
     "dance": "Cha Cha",
     "videos": [
       {
-        "id": 31,
+        "id": 32,
         "title": "Cha Cha · Latin · Level 3",
         "url": "https://youtu.be/DN_9Fq2-Sc0?t=10",
         "type": "video",
@@ -380,7 +393,7 @@
         "description": ""
       },
       {
-        "id": 32,
+        "id": 33,
         "title": "Cha Cha · Latin · Level 2",
         "url": "https://youtu.be/bLVOCpYhQtk?t=10",
         "type": "video",
@@ -390,7 +403,7 @@
         "description": ""
       },
       {
-        "id": 33,
+        "id": 34,
         "title": "Cha Cha · Rhythm · Level 2",
         "url": "https://youtu.be/9xfJJkzXjFo?t=10",
         "type": "video",
@@ -400,7 +413,7 @@
         "description": ""
       },
       {
-        "id": 34,
+        "id": 35,
         "title": "Cha Cha · Rhythm · A",
         "url": "https://drive.google.com/file/d/125vHnVHpdJ8NYAaNTsNQ1ZhCrwymFR3u/view",
         "type": "video",
@@ -411,7 +424,7 @@
         "thumbnail": "thumbnails/cha-cha-rythm.jpg"
       },
       {
-        "id": 35,
+        "id": 36,
         "title": "Cha Cha · Rhythm · B",
         "url": "https://drive.google.com/file/d/1ovu8iP__MMCyKt6zotNghL8ugRuGyZpr/view",
         "type": "video",
@@ -422,7 +435,7 @@
         "thumbnail": "thumbnails/cha-cha-rythm-v2.jpg"
       },
       {
-        "id": 36,
+        "id": 37,
         "title": "Cha Cha · Warm-up",
         "url": "https://drive.google.com/file/d/1an73UScGEUc8oGyEgvwUGUr9dznBo379/view",
         "type": "video",
@@ -435,7 +448,7 @@
         "thumbnail": "thumbnails/cha-cha-warm-up.jpg"
       },
       {
-        "id": 37,
+        "id": 38,
         "title": "Cha Cha · Footwork",
         "url": "https://drive.google.com/file/d/18XfgquBosShBgXQ4ZYvgGvId0Go4Xpgy/view",
         "type": "video",
@@ -453,7 +466,7 @@
     "dance": "Samba",
     "videos": [
       {
-        "id": 38,
+        "id": 39,
         "title": "Samba · Latin · Level 3",
         "url": "https://youtu.be/OD4_HKccs_M?t=10",
         "type": "video",
@@ -463,7 +476,7 @@
         "description": ""
       },
       {
-        "id": 39,
+        "id": 40,
         "title": "Samba · Latin · Level 2",
         "url": "https://youtu.be/JctNCNaBnOY?t=10",
         "type": "video",
@@ -478,7 +491,7 @@
     "dance": "Rumba",
     "videos": [
       {
-        "id": 40,
+        "id": 41,
         "title": "Rumba · Latin · Level 3",
         "url": "https://youtu.be/PkPed-7HH6Q?t=10",
         "type": "video",
@@ -488,7 +501,7 @@
         "description": ""
       },
       {
-        "id": 41,
+        "id": 42,
         "title": "Rumba · Latin · Level 2",
         "url": "https://youtu.be/OdvINyoNVds?t=10",
         "type": "video",
@@ -498,7 +511,7 @@
         "description": ""
       },
       {
-        "id": 42,
+        "id": 43,
         "title": "Rumba · Rhythm · Level 2",
         "url": "https://youtu.be/SeUPqZIQh2c?t=10",
         "type": "video",
@@ -508,7 +521,7 @@
         "description": ""
       },
       {
-        "id": 43,
+        "id": 44,
         "title": "Rumba · Rhythm",
         "url": "https://drive.google.com/file/d/1SnAkQ3Xm_JBY5apDh9fyBVQb9m7s84dn/view",
         "type": "video",
@@ -519,7 +532,7 @@
         "thumbnail": "thumbnails/rumba-rythm.jpg"
       },
       {
-        "id": 44,
+        "id": 45,
         "title": "Rumba · Warm-up",
         "url": "https://drive.google.com/file/d/1TS7QyAcUkJo9LsTmI_jw44v5G0Yi89B3/view",
         "type": "video",
@@ -532,7 +545,7 @@
         "thumbnail": "thumbnails/rumba-warm-up.jpg"
       },
       {
-        "id": 45,
+        "id": 46,
         "title": "Rumba · Alemana",
         "url": "https://drive.google.com/file/d/11tcgjwr1sUNBR58RJZzeoqBM1duoeShD/view",
         "type": "video",
@@ -550,7 +563,7 @@
     "dance": "Paso Doble",
     "videos": [
       {
-        "id": 46,
+        "id": 47,
         "title": "Paso Doble · Latin · Level 3",
         "url": "https://youtu.be/DmJPbdcFgpY?t=10",
         "type": "video",
@@ -561,7 +574,7 @@
         "description": ""
       },
       {
-        "id": 47,
+        "id": 48,
         "title": "Paso Doble · Latin · Level 2",
         "url": "https://drive.google.com/file/d/1udeNDYaaREE5eNnq1R34_SQv32q0i4D5/view",
         "type": "video",
@@ -572,7 +585,7 @@
         "thumbnail": "thumbnails/paso-doble-level-2.jpg"
       },
       {
-        "id": 48,
+        "id": 49,
         "title": "Paso Doble · Fallaway Promenade Attack",
         "url": "https://youtu.be/nDFihjVBSYs",
         "type": "video",
@@ -587,7 +600,7 @@
     "dance": "Jive",
     "videos": [
       {
-        "id": 49,
+        "id": 50,
         "title": "Jive · Latin · Level 3",
         "url": "https://youtu.be/HBeG9S32AuQ?t=10",
         "type": "video",
@@ -597,7 +610,7 @@
         "description": ""
       },
       {
-        "id": 50,
+        "id": 51,
         "title": "Jive · Latin · Level 2",
         "url": "https://youtu.be/WzudJdiB5yE?t=10",
         "type": "video",
@@ -607,7 +620,7 @@
         "description": ""
       },
       {
-        "id": 51,
+        "id": 52,
         "title": "Jive · Warm-up",
         "url": "https://drive.google.com/file/d/1YNZEFkKvTbEGm--7gzVGBbDZrquoUYn-/view",
         "type": "video",
@@ -619,7 +632,7 @@
         "thumbnail": "thumbnails/jive-warm-up.jpg"
       },
       {
-        "id": 52,
+        "id": 53,
         "title": "Jive · QaQ Turn",
         "url": "https://drive.google.com/file/d/1FvINNY2t1bpSNpJFTfbD63dcu2Y48svO/view",
         "type": "video",
@@ -635,7 +648,7 @@
     "dance": "Swing",
     "videos": [
       {
-        "id": 53,
+        "id": 54,
         "title": "Swing · Rhythm · Level 2",
         "url": "https://youtu.be/UNOT72XGBc0?t=10",
         "type": "video",
@@ -645,7 +658,7 @@
         "description": ""
       },
       {
-        "id": 54,
+        "id": 55,
         "title": "Swing · Routine",
         "url": "https://drive.google.com/file/d/1wN2HJdL-TKGgiPtRU4uC8wJwjri4SucS/view",
         "type": "video",
@@ -656,7 +669,7 @@
         "thumbnail": "thumbnails/swing-routine.jpg"
       },
       {
-        "id": 55,
+        "id": 56,
         "title": "Swing · Rhythm · A",
         "url": "https://drive.google.com/file/d/1Fv4NIGiDpHV_kWS-1RKD8KfPuhBe718G/view",
         "type": "video",
@@ -667,7 +680,7 @@
         "thumbnail": "thumbnails/swing.jpg"
       },
       {
-        "id": 56,
+        "id": 57,
         "title": "Swing · Rhythm · B",
         "url": "https://drive.google.com/file/d/1iVVfX7PPJLCXfH4ojyJcDBglT9VEqYQ4/view",
         "type": "video",
@@ -678,7 +691,7 @@
         "thumbnail": "thumbnails/swing-v2.jpg"
       },
       {
-        "id": 57,
+        "id": 58,
         "title": "Swing · Rhythm · Warm-up · A",
         "url": "https://drive.google.com/file/d/1qN-GN2T7mHgPBFOvuj_YAd16zkIheU0i/view",
         "type": "video",
@@ -690,7 +703,7 @@
         "thumbnail": "thumbnails/rhythm-warm-up.jpg"
       },
       {
-        "id": 58,
+        "id": 59,
         "title": "Swing · Rhythm · Warm-up · B",
         "url": "https://drive.google.com/file/d/1pfCHAQddJl5ewoXiRJ5E_LRHCpKN9zPl/view",
         "type": "video",
@@ -702,7 +715,7 @@
         "thumbnail": "thumbnails/swing-rythm-warm-up.jpg"
       },
       {
-        "id": 59,
+        "id": 60,
         "title": "Swing · Showcase · Guys Group",
         "url": "https://drive.google.com/file/d/1FY0tmnXGRN94aNcUZwq23ZV0zgrwINfU/view",
         "type": "video",
@@ -720,7 +733,7 @@
     "dance": "Hustle",
     "videos": [
       {
-        "id": 60,
+        "id": 61,
         "title": "Hustle · Workshop Routine",
         "url": "https://drive.google.com/file/d/1CffvXF5jj5KIB4zwtdVCfS9zOWXyFCR9/view",
         "type": "video",
@@ -731,7 +744,7 @@
         "thumbnail": "thumbnails/hustle-workshop-routine.jpg"
       },
       {
-        "id": 61,
+        "id": 62,
         "title": "Hustle · Cross-Body Lead",
         "url": "https://drive.google.com/file/d/1-9iZ-eFnk-qtusfczzYcD3oqHAHZCwyc/view",
         "type": "video",
@@ -743,7 +756,7 @@
         "thumbnail": "thumbnails/hustle-cross-body-lead.jpg"
       },
       {
-        "id": 62,
+        "id": 63,
         "title": "Hustle · Birgitta · Choreography",
         "url": "https://drive.google.com/file/d/1ddIpV3dYvxC63EKv9AIEkGvbzt7YmtF7/view",
         "type": "video",
@@ -755,7 +768,7 @@
         "thumbnail": "thumbnails/birgitta-hustle.jpg"
       },
       {
-        "id": 63,
+        "id": 64,
         "title": "Hustle · Birgitta · Michael Jackson",
         "url": "https://drive.google.com/file/d/16FfQyV_IvOIq0cFGUaYLvCI1EwSdC4Hm/view",
         "type": "video",
@@ -767,7 +780,7 @@
         "thumbnail": "thumbnails/birgitta-hustle-mj.jpg"
       },
       {
-        "id": 64,
+        "id": 65,
         "title": "Hustle · Showcase",
         "url": "https://drive.google.com/file/d/1heibwYQ7DR4LYOVWzZrM6wFS7saynfKy/view",
         "type": "video",
@@ -784,7 +797,7 @@
     "dance": "Skills",
     "videos": [
       {
-        "id": 65,
+        "id": 66,
         "title": "Skills · Rhythm · Footwork",
         "url": "https://drive.google.com/file/d/1UO-doNU3XmumryQuK1--f2JXQeHLSAmf/view",
         "type": "video",
@@ -797,7 +810,7 @@
         "thumbnail": "thumbnails/rythm-footwork-skill.jpg"
       },
       {
-        "id": 66,
+        "id": 67,
         "title": "Skills · Latin Arms",
         "url": "https://drive.google.com/file/d/18Z0nZqIHyEcb5V-qi804on5EweTS3yNz/view",
         "type": "video",
@@ -809,7 +822,7 @@
         "thumbnail": "thumbnails/latin-arms.jpg"
       },
       {
-        "id": 67,
+        "id": 68,
         "title": "Skills · Positions",
         "url": "https://drive.google.com/file/d/1s01jaI4pvzTR4P6_GfRiqkha1JiaJMcp/view",
         "type": "video",
@@ -822,7 +835,7 @@
         "thumbnail": "thumbnails/latin-exercise.jpg"
       },
       {
-        "id": 68,
+        "id": 69,
         "title": "Skills · International · Warm-up",
         "url": "https://drive.google.com/file/d/1EHwm3cyfT1JjLCaBD17VreYR3XF4hGZe/view",
         "type": "video",
@@ -832,28 +845,6 @@
         ],
         "description": "",
         "thumbnail": "thumbnails/international-warm-up.jpg"
-      },
-      {
-        "id": 69,
-        "title": "Cane Dance · Guys Group · First half",
-        "url": "https://photos.app.goo.gl/RxC1CdUu41BtMXTS9",
-        "type": "video",
-        "tags": [
-          "showcase",
-          "group"
-        ],
-        "description": ""
-      },
-      {
-        "id": 70,
-        "title": "Cane Dance · Guys Group · Latest Version",
-        "url": "https://photos.app.goo.gl/S7xj6YrVTbbfaTWo9",
-        "type": "video",
-        "tags": [
-          "showcase",
-          "group"
-        ],
-        "description": ""
       }
     ]
   },
@@ -861,7 +852,7 @@
     "dance": "Mambo",
     "videos": [
       {
-        "id": 71,
+        "id": 70,
         "title": "Mambo · Follower",
         "url": "https://drive.google.com/file/d/1QVdu3QH6MaYjFt_lyNRLLYM7C3edOR8d/view",
         "type": "video",
